@@ -1,0 +1,6 @@
+{
+  "name": "Reveon Pilates",
+  "description": "Premium organic pilates studio landing and online class booking system",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
